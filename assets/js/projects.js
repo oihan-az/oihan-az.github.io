@@ -4,7 +4,7 @@ const projects = (() => {
   const git = 'https://github.com/oihan-az/';
   const omega = git+'ographics';
   const moduleUrl = omega+'/tree/main/projects/';
-  const docs = 'omega_engine/docs/graphics/';
+  const docs = 'https://oihan-az.github.io/ographics/';
   const acceleration = git+'AccelerationDataStructures';
   const ray = git+'CPU-RayTracer-PhotonMapper';
   const files=(folder, names, ext='webp')=>names.split('|').map(s=>folder+'/'+s+'.'+ext);
@@ -21,12 +21,12 @@ const projects = (() => {
         {name:'OGFX',url:moduleUrl+'ogfx',description:'An API-independent hardware interface with a Vulkan backend for rasterization, compute and hardware ray tracing.'},
         {name:'ORenderGraph',url:moduleUrl+'orendergraph',description:'Derives pass dependencies from resource access, schedules GPU work and inserts synchronization barriers.'},
         {name:'ORenderer',url:moduleUrl+'orenderer',description:'Combines reusable rendering features into pipelines and coordinates frame execution and GPU profiling.'}
-      ],links:{}},
+      ],links:{'Framework docs':docs+'rendering/index.html','Omega docs':docs}},
     {...component,id:'modules',title:'Omega Rendering Modules',short:'Rendering Modules',icon:'modules',
       categories:['Rendering'],tech:['C++','Vulkan','HLSL'],
       summary:'Physically based rendering for real-time scenes, materials and mesh previews.',
       modules:[{name:'Physically Based Rendering (PBR)',key:'pbr',url:moduleUrl+'omega_graphics_modules/omega_pbr'}],
-      links:{'Graphics docs':docs+'index.html'}},
+      links:{'Rendering modules':docs+'rendering/modules.html','PBR docs':docs+'pbr/index.html'}},
     {...component,id:'engine',title:'Omega Engine',short:'Engine',icon:'box',
       categories:['Engine development','Systems'],tech:['C++','CMake'],
       summary:'A modular runtime with a sparse-set ECS, scene serialization and asynchronous asset streaming.',

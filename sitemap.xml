@@ -1,21 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://oihan-az.github.io/</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/index.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/foundations/punctual-light-filtering.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/foundations/participating-media.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/foundations/temporal-accumulation.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/foundations/projected-light-bounds.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/foundations/froxel-grids.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/foundations/history-rectification.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/foundations/cascaded-shadow-maps.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/foundations/shadow-mapping.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/foundations/spatial-filtering.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/systems/graphics-asset-management.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/render-features/volumetric-fog.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/render-features/shadow-map-generation.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/math/spatiotemporal-sampling.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/math/gauss-legendre.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/math/quadtree-allocation.html</loc></url>
-  <url><loc>https://oihan-az.github.io/omega_engine/docs/graphics/math/circle-intersection.html</loc></url>
+  <url><loc>https://oihan-az.github.io/ographics/</loc></url>
 </urlset>
