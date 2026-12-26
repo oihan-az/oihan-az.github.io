@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>404 · Page not found — Oihan Abruña</title>
+<link rel="icon" href="/assets/mark.svg">
+<script>try{if(localStorage.getItem('oa-theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+<style>
+@font-face{font-family:Inter;src:url(/assets/fonts/400Regular.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/fonts/700Bold.woff) format("woff");font-weight:700;font-display:swap}
+:root{color-scheme:dark;--base:#0c0f12;--surface:#12161a;--raised:#191e23;--line:#282f35;--stroke:#343c43;--text:#f4f6f7;--secondary:#c4cbd1;--muted:#99a5af;--accent:#56e3bf;--wash:#112e29;--ink:#071d19;--gold:#e5b469;--bar:68px;--radius:10px}
+:root[data-theme=light]{color-scheme:light;--base:#f9fbfc;--surface:#fff;--raised:#edf1f3;--line:#dde4e7;--stroke:#c8d2d7;--text:#101b22;--secondary:#34414b;--muted:#54636c;--accent:#007660;--ink:white;--wash:#e0f6ee;--gold:#825310}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--bar);scrollbar-gutter:stable}
+body,h1,h2,h3,h4,p,dl,dd,fieldset{margin:0}
+body,button,input,textarea,select{font:400 14px/1.5 Inter,Arial,sans-serif;color:var(--text);letter-spacing:-.015em}
+body{background:var(--base);-webkit-font-smoothing:antialiased}
+button,a,select{cursor:pointer;touch-action:manipulation}
+button,select{padding:0;border:0;background:none}
+a{color:inherit;text-decoration:none}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+::selection{background:var(--accent);color:var(--ink)}
+.wrap{width:min(1160px,89%);margin:auto}
+.icon{width:18px;height:18px;flex-shrink:0;vertical-align:middle}
+i{display:inline-flex}
+header{position:sticky;top:0;z-index:5;background:var(--base);border-bottom:1px solid var(--line)}
+.bar,nav,.account,.btn,.plain,.actions,footer a{display:flex;align-items:center}
+.bar{height:var(--bar)}
+.logo{display:flex;margin-right:42px}
+[data-theme=light] .logo{filter:brightness(.55)}
+nav{gap:31px;height:100%}
+nav a{height:100%;display:grid;align-items:center;position:relative;color:var(--secondary)}
+nav a[aria-current],a:hover,.plain:hover,.related:hover{color:var(--accent)}
+nav a[aria-current]:after{content:'';position:absolute;bottom:-1px;width:100%;height:2px;background:var(--accent)}
+.account{margin-left:auto;gap:21px}
+.social,.plain{color:var(--secondary);display:grid;place-items:center}
+.social .icon,.plain .icon{width:20px;height:20px}
+#theme{border-left:1px solid var(--stroke);padding-left:21px}
+.btn{border-radius:8px;border:1px solid var(--stroke);background:var(--surface);height:43px;gap:9px}
+.btn{padding:0 15px;justify-content:center;white-space:nowrap;font-size:13px;color:var(--secondary)}
+.btn:hover{border-color:var(--muted);background:var(--raised);color:var(--text)}
+.btn.primary{background:var(--accent);color:var(--ink);border:0;font-weight:700;height:38px;letter-spacing:-.02em}
+.primary:hover{filter:brightness(1.09)}
+.primary .icon{width:16px}
+
+html{scrollbar-gutter:auto}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+header{position:relative}
+[data-theme=dark] #theme svg:last-child,[data-theme=light] #theme svg:first-child{display:none}
+main{flex:1;display:grid;align-items:center;isolation:isolate;position:relative;overflow:hidden}
+.message{position:relative;z-index:1;padding:52px 0 68px}
+.code{font-size:clamp(112px,12vw,172px);font-weight:700;line-height:.98;letter-spacing:-.08em;margin-left:-.045em}
+.code span{color:var(--accent)}
+h1{font-size:clamp(32px,3vw,44px);line-height:1.15;letter-spacing:-.05em;margin:19px 0 12px}
+.message p{font-size:16px;color:var(--secondary);line-height:1.65;max-width:38ch;text-wrap:pretty}
+.actions{gap:12px;margin-top:30px}
+.actions .btn{height:44px;padding-inline:18px;font-size:14px}
+.scene{position:absolute;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 74% 46%,rgba(40,190,160,.075),transparent 39%)}
+.scene:before{content:"";position:absolute;inset:0;background:radial-gradient(circle,var(--stroke) .9px,transparent 1px) 50% 50% / 24px 24px;mask-image:radial-gradient(ellipse 42% 75% at 75% 49%,#000,transparent)}
+#terrain{position:absolute;width:82%;height:54%;right:0;bottom:-6%;mask-image:linear-gradient(90deg,transparent 0%,#0001 27%,#000 55%);opacity:.9}
+.scene:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--base),transparent 22%)}
+.cube{position:absolute;left:71%;top:36%;transform:translate(-50%,-50%);width:clamp(215px,23vw,370px);max-height:58%;color:var(--accent)}
+footer{color:var(--muted);border-top:1px solid var(--line);font-size:13px}
+footer .bar{justify-content:space-between}
+footer a{gap:9px}
+@media(min-width:1650px){.cube{left:calc(50% + 350px)}#terrain{width:calc(50% + 520px)}}
+@media(max-width:1100px){.wrap{width:92%}.cube{left:75%}.message p{max-width:34ch}}
+@media(max-width:760px){
+ :root{--bar:60px}.wrap{width:91%}.account{gap:13px}.social{display:none}#theme{border:0;padding:0}
+ nav{gap:20px}.logo{margin-right:24px}.logo svg{width:28px}
+ .message p{max-width:31ch;font-size:15px}.actions .btn{padding-inline:13px;font-size:13px}
+ .cube{left:77%;width:180px}
+}
+@media(max-width:620px){
+ .logo{margin-right:17px}nav{gap:15px}nav a{font-size:13px}.account .primary{padding:0 11px;font-size:12px;height:33px}.account .primary i{display:none}
+ main{align-items:start}
+ .message{padding:clamp(35px,7vh,68px) 0 clamp(175px,32vh,310px)}
+ .code{font-size:clamp(86px,22vw,115px)}
+ .scene{background:radial-gradient(ellipse at 79% 23%,rgba(40,190,160,.085),transparent 32%)}
+ .scene:before{mask-image:radial-gradient(ellipse 66% 45% at 90% 15%,#000,transparent)}
+ .cube{top:clamp(20px,5vh,48px);left:78%;width:clamp(95px,29vw,140px);transform:translateX(-50%)}
+ #terrain{width:150%;right:-17%;height:34%;bottom:-4%;mask-image:none}
+ .message p{max-width:36ch}h1{margin-top:22px}
+ .actions{gap:10px;margin-top:23px}
+ footer{font-size:12px}
+}
+@media(max-width:380px){
+ .logo{margin-right:10px}.logo svg{width:24px}nav{gap:10px}.account{gap:9px}.account .primary{padding:0 8px}nav a{font-size:12px}
+ .actions .btn{padding-inline:10px;gap:6px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="/" aria-label="Oihan Abruña home"><svg width="34" height="36" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 38" fill="none" stroke="#52e3bd" stroke-width="2.3" stroke-linejoin="round"><path d="M18 2 33 10.5V27.5L18 36 3 27.5V10.5ZM3 10.5 18 19 33 10.5M18 19V36M10.5 6.25 25.5 14.75V23.25L18 27.5 10.5 23.25V14.75L25.5 6.25"/></svg></a>
+<nav aria-label="Main"><a href="/#portfolio">Projects</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
+<div class="account">
+<a class="social" href="https://github.com/oihan-az" aria-label="GitHub" title="GitHub"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 22v-3.5c-4.1 1-4.2-2-6-2.5m12 6v-4c0-1-.3-1.6-.8-2 3.4-.4 6.8-1.6 6.8-7a5.4 5.4 0 00-1.5-3.8 5.5 5.5 0 00-.2-3.3c-1.3-.1-2.8.6-4 1.4a14 14 0 00-6.6 0C7.5 2.5 6 1.8 4.7 1.9a5.5 5.5 0 00-.2 3.3A5.4 5.4 0 003 9c0 5.4 3.4 6.6 6.8 7-.5.4-.8 1-.8 2v4"/></svg></a>
+<a class="social" href="https://www.linkedin.com/in/oihan-abru%C3%B1a" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4v12H3zM7 4.5a2 2 0 11-4 0 2 2 0 014 0M11 9h3.5v1.7C17 7.3 21 9 21 13v8h-3.5v-6.6c0-3.2-3-3.2-3 0V21H11z"/></svg></a>
+<button id="theme" class="plain" aria-label="Toggle theme" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 11-10 0 5 5 0 0110 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1111 3a7.5 7.5 0 0010 10Z"/></svg></button>
+<a class="btn primary" href="/assets/docs/Oihan_Abruña_CV.pdf" target="_blank" rel="noopener"><i><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H5v20h14V7z M14 2v6h5 M9 12h6 M9 16h6"/></svg></i>View CV</a>
+</div></div></header>
+
+<main>
+ <div class="wrap message">
+  <div class="code">404<span aria-hidden="true">.</span></div>
+  <h1>Page not found</h1>
+  <p>This link may be out of date, or the address might be incorrect.</p>
+  <div class="actions">
+   <a class="btn primary" href="/#portfolio"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>Browse projects</a>
+   <a class="btn" href="/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M3 10 12 3 21 10V21H15V14H9V21H3Z"/></svg>Home</a>
+  </div>
+ </div>
+ <div class="scene" aria-hidden="true">
+  <canvas id="terrain"></canvas>
+  <svg class="cube" viewBox="0 0 300 340" fill="none" stroke="currentColor" stroke-linejoin="round">
+   <g stroke-dasharray="4 7" opacity=".5"><path d="M56 172V253L150 306 244 253V172M150 225V306M56 253L150 200 244 253"/></g>
+   <g stroke-width="1.7" fill="currentColor">
+    <path d="M150 32 244 85 150 138 56 85Z" fill-opacity=".12"/>
+    <path d="M56 85 150 138V244L56 191Z" fill-opacity=".07"/>
+    <path d="M150 138 244 85V191L150 244Z" fill-opacity=".025"/>
+   </g>
+   <g opacity=".45">
+    <path d="M103 58.5 197 111.5V217L103 164V58.5M197 58.5 103 111.5V217L197 164V58.5M56 138 150 191 244 138M56 138 150 85 244 138"/>
+    <path stroke-dasharray="4 5" d="M150 32V138M150 138 56 191M150 138 244 191"/>
+   </g>
+   <g fill="currentColor">
+    <circle cx="150" cy="32" r="3.5"/><circle cx="244" cy="85" r="3.5"/><circle cx="56" cy="85" r="3.5"/><circle cx="150" cy="138" r="3.5"/><circle cx="56" cy="191" r="3.5"/><circle cx="244" cy="191" r="3.5"/><circle cx="150" cy="244" r="3.5"/>
+   </g>
+  </svg>
+ </div>
+</main>
+<footer><div class="wrap bar"><span>© <span id="year">2026</span> Oihan Abruña</span><a href="/#contact">Contact <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></footer>
+<script>
+const root=document.documentElement, toggle=document.getElementById('theme');
+toggle.hidden=false;
+function label(){
+ toggle.title='Switch to '+(root.dataset.theme==='dark'?'light':'dark')+' theme';
+ toggle.setAttribute('aria-label',toggle.title);
+}
+toggle.addEventListener('click',()=>{
+ root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';
+ label();
+ try{localStorage.setItem('oa-theme',root.dataset.theme)}catch{}
+});
+label();
+document.getElementById('year').textContent=new Date().getFullYear();
+if(location.protocol==='file:'){
+ for(const a of document.querySelectorAll('a[href^="/"]')){
+   const path=a.getAttribute('href').slice(1);
+   a.href=path.startsWith('assets/')?path:'index.html'+path;
+ }
+}
+// Orthographic height field. Draw its triangles back to front, only on resize/theme changes.
+(() => {
+  const canvas = document.querySelector('#terrain'), ctx = canvas.getContext('2d');
+  if (!ctx) return;
+  const {sin, cos, exp} = Math;
+  function elevation(x,z) {
+    const hill = (cx,cz,w,d) => exp(-(((x-cx)/w)**2+((z-cz)/d)**2));
+    const ridge = 165*hill(640,0.36,134,.22)+98*hill(400,.53,132,.22)
+      +118*hill(960,.5,180,.23)+82*hill(720,.94,240,.29)+46*hill(134,.8,170,.28);
+    const u=x+z*48;
+    const detail = sin(.032*u+sin(z*14))*9+cos(u*.067+z*18)*5
+      +sin(u*.133+z*32)*2.5+cos(u*.255-z*55)*1.5;
+    return ridge*(1+detail*.008)+detail*.54+13*sin(x*.016+z*9)+16*sin(x*.008-z*7);
+  }
+  function draw() {
+    const light = document.documentElement.dataset.theme==='light';
+    const w=canvas.clientWidth,h=canvas.clientHeight, ratio=Math.min(window.devicePixelRatio||1,2);
+    canvas.width=w*ratio; canvas.height=h*ratio;
+    ctx.setTransform(w*ratio/1000,0,0,h*ratio/330,0,0);
+    ctx.fillStyle=light?'#297e7a38':'#70d6d32e';
+    for(let i=0;i<1000;i+=22)for(let y=8;y<330;y+=22)ctx.fillRect(i,y,1.3,1.3);
+    const row=j=>Array.from({length:132},(_,i)=>{
+      const z=j/42, x=500+(i-66)*(9+4*z)+z*91+sin(i*12+j*4)*1.7;
+      const e=elevation(x,z);
+      return {x,y:153+z*202-e,e};
+    });
+    let prev=row(0);
+    ctx.lineJoin='round';
+    for(let j=1;j<=43;j++){
+      const curr=row(j);
+      for(let i=1;i<curr.length;i++){
+        const a=prev[i-1],b=prev[i],c=curr[i],d=curr[i-1];
+        const shade=Math.max(0,Math.min(1,.18+d.e/255+(d.e-c.e)*.025+(d.e-a.e)*.009));
+        ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.lineTo(c.x,c.y);ctx.lineTo(d.x,d.y);ctx.closePath();
+        ctx.fillStyle=light?`hsl(165 36% ${98-18*shade}%)`:`hsl(${195-30*shade} 53% ${6+10*shade}%)`;
+        ctx.fill();
+        ctx.moveTo(a.x,a.y);ctx.lineTo(c.x,c.y);
+        ctx.strokeStyle=light?`rgba(0,111,101,${.16+.63*shade})`:`rgba(${34+76*shade},${142+109*shade},${160+56*shade},${.16+.77*shade})`;
+        ctx.lineWidth=.75;ctx.stroke();
+        if((i*37+j*173)%43===0) {
+          ctx.fillStyle=light?'#198976':'#a0ffed';
+          ctx.beginPath();ctx.arc(a.x,a.y,1.45,0,Math.PI*2);ctx.fill();
+        }
+      }
+      prev=curr;
+    }
+  }
+  new ResizeObserver(draw).observe(canvas);
+  new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+
+</script>
+</body></html>
