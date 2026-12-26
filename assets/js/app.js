@@ -111,7 +111,7 @@ function card(p){
  <span class="desc">${p.summary}</span><span class="tags">${tags(p)}</span></span></button>`;
 }
 function spotlight(){
- return '<section class="feature" aria-label="Featured project, Omega"><div class="identity">'+logo+'<div><small>Featured project</small><h3>Omega Engine</h3></div></div><div class="modules">'+families.map(p=>'<button data-open="'+p.id+'">'+icon(p.icon)+p.short+icon('right')+'</button>').join('')+'</div></section>';
+ return '<section class="feature" aria-label="Featured project, Omega"><a class="identity" href="https://oihan-az.github.io/ographics/" aria-label="Omega Engine documentation">'+logo+'<div><small>Featured project</small><h3>Omega Engine</h3></div></a><div class="modules">'+families.map(p=>'<button data-open="'+p.id+'">'+icon(p.icon)+p.short+icon('right')+'</button>').join('')+'</div></section>';
 }
 // Index only content relevant to this preview, including its offline README sections.
 const indexText = new Map(projects.map(p=>{
